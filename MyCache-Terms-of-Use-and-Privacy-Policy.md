@@ -1,13 +1,31 @@
 # MyCache
 Terms of Use and Privacy Policy ("Terms")
 
-**Last updated: May 02, 2017**
+**Last updated: May 17, 2021**
 
 Please read these Terms of Use ("Terms", "Terms of Use") carefully before using MyCache (the "Service") authored by Mayank Sindwani ("us", "we", or "our").
 
 Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms. These Terms apply to all visitors, users and others who access or use the Service.
 
 By accessing or using the Service you agree to be bound by these Terms. If you disagree with any part of the terms then you may not access the Service. This Terms of Use is licensed by TermsFeed Generator to Mayank Sindwani.
+
+## SOURCE CODE
+
+Applicable to all distributed MyCache source code:
+
+Copyright 2021 Mayank Sindwani
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
 
 ## LINKS TO OTHER WEBSITES
 
